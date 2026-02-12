@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encontrar persona</title>
+</head>
+<body>
+    <h1>Encontrar persona</h1> 
+    <div th:if="${person}"> 
+        <p><strong>ID:</strong> <span th:text="${person.id}"></span></p> 
+        <p><strong>Nombre:</strong> <span th:text="${person.dni}"></span></p> 
+        <p><strong>Apellidos:</strong> <span th:text="${person.nombre}"></span></p> 
+        <p><strong>Edad:</strong> <span th:text="${person.apellidos}"></span></p> 
+        <p><strong>Email:</strong> <span th:text="${person.edad}"></span></p> 
+    </div> 
+    <div th:if="${person == null}"> La persona no se ha encontrado. </div>
+</body>
+</html>

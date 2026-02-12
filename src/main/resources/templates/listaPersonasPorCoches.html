@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personas ordenadas por coches</title>
+</head>
+<body>
+
+    <h1>Personas ordenadas por número de coches</h1>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellidos</th>
+            <th>Número de coches</th>
+        </tr>
+
+        <tr th:each="p : ${personas}">
+            <td th:text="${p.id}"></td>
+            <td th:text="${p.nombre}"></td>
+            <td th:text="${p.apellidos}"></td>
+            <td th:text="${p.coches != null ? p.coches.size() : 0}"></td>
+        </tr>
+    </table>
+
+</body>
+</html>

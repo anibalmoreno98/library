@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar coche</title>
+</head>
+<body>
+    <h1>Eliminar coche</h1>
+
+    <div th:if="${eliminado}">
+        El coche se ha eliminado correctamente.
+    </div>
+
+    <div th:if="${!eliminado}">
+        No se ha podido eliminar el coche. La matrícula no existe.
+    </div>
+
+</body>
+</html>

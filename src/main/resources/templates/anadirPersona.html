@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Añadir persona</h1>
+    <div th:if="${anadido}">
+        La persona se ha añadido correctamente.
+    </div>
+    <div th:if="${!anadido}">
+        La persona no se ha añadido correctamente.
+    </div>
+</body>
+</html>

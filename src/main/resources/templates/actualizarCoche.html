@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar color</title>
+</head>
+<body>
+    <h1>Actualizar color del coche</h1>
+
+    <div th:if="${actualizado}">
+        El color del coche se ha actualizado correctamente.
+    </div>
+
+    <div th:if="${!actualizado}">
+        No se ha podido actualizar el color del coche.
+    </div>
+
+</body>
+</html>
